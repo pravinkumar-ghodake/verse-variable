@@ -342,6 +342,132 @@ languages:
       preserve_original_script: true
       english_translation: true
 
+  # ==========================================================
+  # BENGALI
+  # ==========================================================
+
+  - id: "bengali"
+    name: "Bengali"
+    native_name: "বাংলা"
+
+    code: "bn"
+    script: "Bengali"
+    script_code: "Beng"
+
+    direction: "ltr"
+
+    typography:
+      font_family: "Noto Serif Bengali"
+      css_stack: '"Noto Serif Bengali", serif'
+      style: "serif"
+      text_align: "left"
+      line_height: 2.0
+      letter_spacing: "normal"
+
+    transliteration:
+      supported: true
+      recommended: false
+      format: "Readable Roman transliteration"
+
+    editorial_scope:
+      - "Classical Bengali poetry"
+      - "Modern Bengali poetry"
+      - "Devotional and folk poetry"
+      - "Philosophical writing"
+      - "Literary songs"
+      - "Contemporary lyrical writing"
+
+    display:
+      label: "Original text · Bengali"
+      show_native_name: true
+      preserve_original_script: true
+      english_translation: true
+
+  # ==========================================================
+  # PUNJABI
+  # ==========================================================
+
+  - id: "punjabi"
+    name: "Punjabi"
+    native_name: "ਪੰਜਾਬੀ"
+
+    code: "pa"
+    script: "Gurmukhi"
+    script_code: "Guru"
+
+    direction: "ltr"
+
+    typography:
+      font_family: "Noto Serif Gurmukhi"
+      css_stack: '"Noto Serif Gurmukhi", serif'
+      style: "serif"
+      text_align: "left"
+      line_height: 2.0
+      letter_spacing: "normal"
+
+    transliteration:
+      supported: true
+      recommended: false
+      format: "Readable Roman transliteration"
+
+    editorial_scope:
+      - "Kissa literature"
+      - "Sufi poetry"
+      - "Folk poetry"
+      - "Modern Punjabi poetry"
+      - "Ghazal"
+      - "Philosophical expressions"
+      - "Literary songs"
+
+    display:
+      label: "Original text · Punjabi"
+      show_native_name: true
+      preserve_original_script: true
+      english_translation: true
+
+  # ==========================================================
+  # GUJARATI
+  # ==========================================================
+
+  - id: "gujarati"
+    name: "Gujarati"
+    native_name: "ગુજરાતી"
+
+    code: "gu"
+    script: "Gujarati"
+    script_code: "Gujr"
+
+    direction: "ltr"
+
+    typography:
+      font_family: "Noto Serif Gujarati"
+      css_stack: '"Noto Serif Gujarati", serif'
+      style: "serif"
+      text_align: "left"
+      line_height: 2.0
+      letter_spacing: "normal"
+
+    transliteration:
+      supported: true
+      recommended: false
+      format: "Readable Roman transliteration"
+
+    editorial_scope:
+      - "Bhajan"
+      - "Pad"
+      - "Folk poetry"
+      - "Modern Gujarati poetry"
+      - "Gujarati ghazal"
+      - "Philosophical writing"
+      - "Literary songs"
+
+    display:
+      label: "Original text · Gujarati"
+      show_native_name: true
+      preserve_original_script: true
+      english_translation: true
+
+
 # ------------------------------------------------------------
 # 3. SHARED LITERARY PRESENTATION RULES
 # ------------------------------------------------------------
