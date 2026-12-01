@@ -5,7 +5,7 @@ layout: default
 {% assign week_id = page.week_id | default: page.slug %}
 
 {% assign weekly_entries = site.entries
-  | where: "week", week_id
+  | where: "week_id", week_id
   | sort: "entry_number"
 %}
 
