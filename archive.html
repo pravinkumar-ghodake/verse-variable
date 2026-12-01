@@ -228,7 +228,7 @@ keywords:
         {% assign week_id = week.week_id | default: week.slug %}
 
         {% assign week_entries = site.entries
-          | where: "week", week_id
+          | where: "week_id", week_id
           | sort: "entry_number"
         %}
 
