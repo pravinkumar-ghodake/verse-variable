@@ -8,9 +8,10 @@ kicker: "INDIA'S MULTILINGUAL LITERARY HERITAGE"
 seo_title: "Indian Languages, Poetry & Literary Traditions | Verse & Variable"
 
 description: >-
-  Explore Hindi, Urdu, Marathi, Kannada, Tamil, Malayalam
-  and Telugu poetry, shayari, ghazals, literary works and
-  original-language expressions in Verse & Variable.
+  Explore Hindi, Urdu, Marathi, Kannada, Tamil, Malayalam,
+  Telugu, Bengali, Punjabi and Gujarati poetry, shayari,
+  ghazals, literary works and original-language expressions
+  in Verse & Variable.
 
 permalink: /languages/
 
@@ -28,6 +29,9 @@ keywords:
   - Tamil literature
   - Malayalam poetry
   - Telugu poetry
+  - Bengali literature
+  - Punjabi poetry
+  - Gujarati literature
   - Multilingual literary archive
 
 related_links:
@@ -44,13 +48,13 @@ related_links:
 
 India's literary traditions cannot be understood through a single language, a single literary form or a single cultural perspective. Across centuries, poets, writers, philosophers and lyricists have expressed the complexities of human experience through remarkably different linguistic traditions.
 
-I want this archive to reflect that diversity. Urdu shayari and ghazals, Hindi poetry, Marathi kavita, Kannada vachanas, Tamil classical literature, Malayalam poetry and Telugu literary expression each offer distinct ways of observing the world. Their histories, rhythms, imagery and literary conventions deserve to be encountered on their own terms.
+I want this archive to reflect that diversity. Urdu shayari and ghazals, Hindi poetry, Marathi kavita, Kannada vachanas, Tamil classical literature, Malayalam poetry, Telugu literary expression, Bengali poetry, Punjabi literature and Gujarati compositions each offer distinct ways of observing the world. Their histories, rhythms, imagery and literary conventions deserve to be encountered on their own terms.
 
 The original language is never merely an intermediate step towards English. It is the primary literary expression. English provides the medium through which I explore its meaning, translate its nuances and develop the reflections.
 
 ---
 
-## The Seven Language Collections
+## The Ten Language Collections
 
 <div class="language-grid">
 
@@ -68,7 +72,6 @@ The original language is never merely an intermediate step towards English. It i
     class="language-card"
     id="language-{{ language.id }}"
   >
-
     <span
       class="language-native"
       lang="{{ language.code }}"
@@ -116,7 +119,6 @@ The original language is never merely an intermediate step towards English. It i
       </a>
 
     {% else %}
-
       <span class="language-collection-status">
         Collection developing
       </span>
@@ -199,13 +201,43 @@ Classical compositions, modern poetry, philosophical verses and selected lyrical
 
 Particular attention will be given to the relationship between literary expression, the cultural context of the work and the possibilities of meaningful English translation.
 
+## Bengali — Poetry, Imagination and Human Experience
+
+বাংলা
+
+Bengali literature encompasses a remarkable range of poetic, philosophical, lyrical and narrative expression. The works of Rabindranath Tagore, Kazi Nazrul Islam, Jibanananda Das and Sukanta Bhattacharya offer distinct perspectives on nature, individuality, history, social experience and the human condition.
+
+From older literary and devotional traditions to Baul songs, modern poetry and contemporary literary expression, Bengali writing carries a distinctive interplay of imagination, rhythm, memory and intellectual inquiry.
+
+The archive will approach Bengali works through their original language, taking care to preserve their imagery, literary conventions and cultural context in transliteration and English translation.
+
+## Punjabi — Poetry, Folk Traditions and Human Expression
+
+ਪੰਜਾਬੀ
+
+Punjabi literature carries a vibrant tradition of poetry, oral expression, narrative verse and philosophical reflection. The poetry associated with Baba Farid, Bulleh Shah and Shah Hussain, the celebrated narrative tradition of Waris Shah, and the modern literary voices of Amrita Pritam, Mohan Singh and Shiv Kumar Batalvi offer an expansive field for exploration.
+
+Kafis, qisse, folk poetry, modern Punjabi verse, ghazals and lyrical compositions each reveal distinctive ways of expressing love, separation, longing, social experience and the complexities of human life.
+
+Punjabi literature has an important presence in both Gurmukhi and Shahmukhi scripts. The Indian Punjabi collection will primarily present original Gurmukhi text, while the wider literary tradition and its multiple scripts will be recognised with appropriate care. Transliteration and English translation will aim to preserve the original expression rather than flatten its linguistic and poetic character.
+
+## Gujarati — Poetry, Bhajan and Literary Reflection
+
+ગુજરાતી
+
+Gujarati literature offers a rich tradition of devotional compositions, philosophical poetry, folk expression and modern literary writing. The works associated with Narsinh Mehta, Akho, Premanand and Narmad provide important foundations, while the literary contributions of Jhaverchand Meghani, Umashankar Joshi and other modern writers open further possibilities for exploration.
+
+Bhajans, pads, narrative poetry, folk compositions, Gujarati ghazals and contemporary poetry each bring distinctive literary forms and perspectives into the language's wider tradition.
+
+The archive will explore these expressions through their original Gujarati text, with attention to the nuances of poetic language, historical context and the relationship between literary form and human experience.
+
 ---
 
-## Beyond the Seven Languages
+## Beyond the Ten Languages
 
-The initial language collections provide the cultural foundation of the journal, but they do not represent a boundary around its literary interests.
+The ten language collections listed above provide an expanding foundation for the journal, but they do not represent a boundary around its literary interests.
 
-There is considerable room to explore Punjabi, Bengali, Sanskrit, Kashmiri, Assamese, Odia, Sindhi, Konkani and other Indian literary traditions as the archive develops. Significant literary contributions from outside India may also be included where they enrich the wider conversation.
+There is considerable room to explore Sanskrit, Kashmiri, Assamese, Odia, Sindhi, Konkani, Manipuri and other Indian literary traditions as the archive develops. Significant literary contributions from outside India may also be included where they enrich the wider conversation.
 
 The guiding principle is appreciation based on literary and intellectual merit, supported by accurate attribution and historical context.
 
@@ -221,6 +253,6 @@ The intention is to build an archive in which a reader can arrive through a fami
 
 *Different languages carry different ways of seeing the world. Their words may change, their rhythms may differ, but the human experiences they express often invite us into the same fundamental questions.*
 
-
 **Verse & Variable**
+
 Lafz se Lehar tak
