@@ -29,6 +29,12 @@
   --font-malayalam: "Noto Serif Malayalam", serif;
   --font-telugu: "Noto Serif Telugu", serif;
 
+   /* Newly supported Indian scripts */
+  --font-bengali: "Noto Serif Bengali", serif;
+  --font-gurmukhi: "Noto Serif Gurmukhi", serif;
+  --font-gujarati: "Noto Serif Gujarati", serif;
+  --font-odia: "Noto Serif Oriya", serif;
+
   --font-monospace: "IBM Plex Mono", monospace;
    /* Script-aware typography calibration */
   --font-size-devanagari-literary: 1rem;
