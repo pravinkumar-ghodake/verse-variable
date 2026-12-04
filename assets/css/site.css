@@ -1304,6 +1304,57 @@ button {
 
 
 /* ============================================================
+   NEW SCRIPT TYPOGRAPHY — WEEK 04 AND FUTURE LANGUAGES
+   ============================================================ */
+
+/* Bengali */
+
+.original-text--bengali {
+  font-family: var(--font-bengali);
+  font-size: var(--font-size-indic-literary);
+  line-height: var(--line-height-indic-literary);
+}
+
+/* Punjabi — Gurmukhi */
+
+.original-text--punjabi {
+  font-family: var(--font-gurmukhi);
+  font-size: var(--font-size-indic-literary);
+  line-height: var(--line-height-indic-literary);
+}
+
+/* Gujarati */
+
+.original-text--gujarati {
+  font-family: var(--font-gujarati);
+  font-size: var(--font-size-indic-literary);
+  line-height: var(--line-height-indic-literary);
+}
+
+/* Odia */
+
+.original-text--odia,
+.original-text--oriya {
+  font-family: var(--font-odia);
+  font-size: var(--font-size-indic-literary);
+  line-height: var(--line-height-indic-literary);
+}
+
+
+/* Match the parent quotation container to the script size */
+
+.literary-text:has(.original-text--bengali),
+.literary-text:has(.original-text--punjabi),
+.literary-text:has(.original-text--gujarati),
+.literary-text:has(.original-text--odia),
+.literary-text:has(.original-text--oriya) {
+  font-size: var(--font-size-indic-literary);
+  line-height: var(--line-height-indic-literary);
+}
+
+
+
+/* ============================================================
    17. TRANSLATION PRESENTATION
    ============================================================ */
 
