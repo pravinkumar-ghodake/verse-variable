@@ -1245,7 +1245,12 @@ button {
 }
 
 .original-text--hindi,
-.original-text--marathi {
+.original-text--marathi
+.original-text--sanskrit,
+.original-text--nepali,
+.original-text--maithili,
+.original-text--dogri,
+.original-text--bodo {
   direction: ltr;
   text-align: right;
 
