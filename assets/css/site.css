@@ -1261,12 +1261,32 @@ button {
   line-height: 2;
 }
 
+
+/* English original expression */
+
+.original-text--english {
+  font-family: var(--font-reading);
+  font-size: 0.93rem;
+  line-height: 1.85;
+}
+
+
 /* Match Devanagari quotation container to its actual text size */
 .literary-text:has(.original-text--hindi),
-.literary-text:has(.original-text--marathi) {
+.literary-text:has(.original-text--marathi),
+.literary-text:has(.original-text--sanskrit){
   font-family: var(--font-devanagari);
   font-size: var(--font-size-devanagari-literary);
   line-height: 2;
+}
+
+
+/* Match English original quotation container to reading size */
+
+.literary-text:has(.original-text--english) {
+  font-family: var(--font-reading);
+  font-size: 0.93rem;
+  line-height: 1.85;
 }
 
 
